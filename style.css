@@ -46,6 +46,8 @@ html{
 }
 body{
     position: relative;
+    overflow-x: hidden;
+    width: 100%;
 }
 /* styling for whole site */
 ul{
@@ -367,7 +369,7 @@ main .menu-section{
     flex-wrap: wrap;
 }
 .gallary .container .items{
-    padding: 90px;
+    padding: 10px;
 }
 .gallary .container .items .item{
     display: flex;
@@ -520,5 +522,27 @@ main .menu-section{
     margin-top: 30px;
     width: 90%;
     height: 70vh;
+    }
+    .gallary .container .items .item .containt .image{
+        display: flex;
+        border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+        width: 10rem;
+        height: 7rem;
+        position: relative;
+    }
+    .gallary .container .items .item .containt .image img{
+        position: absolute;
+        width: 10rem;
+        min-width: 5rem;
+        border-radius: 10px;
+        border-radius: 10p;
+        transition: 0.8s;
+    }
+    .gallary .container .items .item .containt .image img:hover{
+    width: 15rem;
+    transform: scale(1);
 }
+
 }
